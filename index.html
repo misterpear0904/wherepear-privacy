@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WherePear — Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1f2328; }
+    h1, h2 { color: #0e1117; }
+    .badge { display: inline-block; background: #e6f9f1; color: #0d6e4f; padding: 4px 10px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <span class="badge">100% Offline · Zero Data Collection</span>
+  <h1>WherePear Privacy Policy</h1>
+  <p><strong>Effective Date:</strong> December 12, 2026</p>
+  <p>WherePear ("the App") is a peer-to-peer device finder designed to locate your own Android phones and tablets using Bluetooth Low Energy (BLE), Ultra-Wideband (UWB), and optional on-device ARCore sensor fusion.</p>
+
+  <h2>1. Data Collection &amp; Sharing</h2>
+  <p>WherePear <strong>does not collect, store, transmit, or share any personal data</strong> with the developer or any third party. The release version of WherePear does not even request the Android <code>INTERNET</code> permission and contains no analytics, advertising SDKs, or cloud backends.</p>
+
+  <h2>2. Permissions Used</h2>
+  <ul>
+    <li><strong>Bluetooth (Scan, Advertise, Connect) &amp; UWB Ranging:</strong> Used strictly locally between your two nearby devices to discover each other, authenticate via mutual HMAC-SHA256 challenge-response, and measure peer-to-peer distance.</li>
+    <li><strong>Camera (Optional):</strong> Used exclusively on-device by Google Play Services for AR (ARCore) to compute visual-inertial odometry for 360° directional guidance. No photos, videos, or camera frames are ever recorded, saved, or transmitted.</li>
+    <li><strong>Notifications &amp; Foreground Service (Connected Device):</strong> Used to keep your device discoverable as a beacon while the screen is off and to show a persistent status notification that you can turn off at any time.</li>
+  </ul>
+
+  <h2>3. Data Retention</h2>
+  <p>All sensor readings, UWB distances, and BLE scan entries exist strictly in volatile memory during an active session and are discarded when the session ends. An optional user-chosen Private Group Key (if configured) is stored only locally on your device.</p>
+
+  <h2>4. Contact</h2>
+  <p>If you have questions about this Privacy Policy, please contact the developer via the support email listed on the Google Play Store listing.</p>
+</body>
+</html>
